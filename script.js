@@ -17,7 +17,7 @@ if( phone.value.length !==10){
    alert("s'il vous plait ,entre un numero de telephone valide (10 chiffres)");
    return;
 }
-alert("succes ! ,votre commande a été reçue .");
+formOrder.submit(); // JS: "Safi form passed, sifto l PHP!"
 });
 let temps = document.getElementById("timer");
 // on va cree une variable qui contien la valeur de 600 explication : 10 minutes contien 600 seconds

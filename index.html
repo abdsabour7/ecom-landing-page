@@ -25,15 +25,15 @@
     <!-- 3. Formulaire Section -->
     <section class="form-section" id="order-section">
         <h2>3ammar l-Ma3loumat dyalk hna:</h2>
-        <form id="order-form">
+        <form id="order-form" action="submit.php" method="post">
             <div class="form-group">
                 <label for="fullname">L-Ism l-Kamil:</label>
-                <input type="text" id="fullname" placeholder="Nom ...">
+                <input type="text" id="fullname" placeholder="Nom ..." name="fullname">
             </div>
             
             <div class="form-group">
                 <label for="phone">Raqm l-Hatif:</label>
-                <input type="text" id="phone" placeholder="06XXXXXXXX">
+                <input type="text" id="phone" placeholder="06XXXXXXXX" name="phone">
             </div>
 
             <button type="submit">Confirmé l'-Talab'</button>
